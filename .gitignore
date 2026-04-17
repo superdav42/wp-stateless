@@ -26,3 +26,6 @@ package-lock.json
 *.pid
 *.gz
 wp-stateless.wiki
+
+# AI DevOps local config
+.aidevops.json
